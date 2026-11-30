@@ -18,6 +18,7 @@ It is a plain static site: HTML files, one CSS file, and images. No frameworks, 
 | The Film (synopsis, opening scene, statement, filmmakers, credits) | `film/index.html` |
 | Screenings | `screenings/index.html` |
 | Press & Festivals (loglines, specs, stills, contacts) | `press/index.html` |
+| Give (donation page, linked from the QR code and the green bar on every page) | `give/index.html` |
 | Support | `support/index.html` |
 | Page-not-found | `404.html` |
 | All colors, fonts and spacing | `css/style.css` (colors are at the top) |
@@ -27,7 +28,7 @@ It is a plain static site: HTML files, one CSS file, and images. No frameworks, 
 | Full-resolution press photos | `press/stills/` |
 | Press photo zip | `press/emily-hope-press-stills.zip` |
 
-The header and footer are repeated in every page. If you change a link, an email address or the footer text, change it in all six HTML files.
+The header and footer are repeated in every page. If you change a link, an email address or the footer text, change it in every HTML file.
 
 ## Common tasks
 
@@ -40,6 +41,8 @@ The header and footer are repeated in every page. If you change a link, an email
 **Change a photo caption.** Captions appear in `<figcaption>` tags. The same caption may appear on the Press page and on another page; search all files for the old text.
 
 **Add or replace a photo.** Save three copies, 800, 1600 and 2400 pixels wide, in `img/stills/` using the naming pattern already there, and update the `<img>` tag. Add the original to `press/stills/` if it should be downloadable. Never alter photographs beyond resizing and cropping.
+
+**Update the fundraising goal or budget.** In `give/index.html`, find the `GOAL AND PROGRESS` and `FUNDING NEEDS` comments. Online gifts go to FilmNorth's form for this project; checks and donor-advised fund gifts go to FilmNorth (EIN 41-1594894) with the working title "Will She Remember Me?" noted.
 
 **Email signup.** The "Stay in touch" form on the Home, Screenings and Support pages sends addresses to Kit (kit.com), form "Emily Hope updates" (ID 10171319). Kit emails a confirmation link, then sends people to `thanks/` and `thanks/confirmed/`. Subscribers and broadcasts are managed in Kit, not here.
 
