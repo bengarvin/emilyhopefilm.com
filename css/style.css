@@ -3,7 +3,7 @@
 
 :root {
   --bg: #f7f3ec;          /* warm paper */
-  --bg-alt: #efe8dc;      /* slightly deeper paper for alternating sections */
+  --bg-alt: #e9dfcd;      /* slightly deeper paper for alternating sections */
   --ink: #24221f;         /* body text */
   --muted: #6a645b;       /* captions, secondary text */
   --line: #ddd4c5;        /* hairlines */
@@ -242,3 +242,13 @@ figcaption { font-size: 0.9rem; line-height: 1.5; color: var(--muted); margin-to
 .give-bar a { display: block; padding: 0.55rem 1rem; color: var(--accent-ink); text-decoration: none; }
 .give-bar a:hover .give-bar-cta, .give-bar a:focus .give-bar-cta { text-decoration: underline; }
 .give-bar-cta { font-weight: 600; margin-left: 0.35rem; }
+
+/* Give page: small photos set into the text, a note of thanks, and a separated signup band */
+.float-photo.float-wide { width: 13rem; }
+@media (min-width: 48rem) { .float-photo.float-wide { width: 15rem; } }
+.float-photo.float-left { float: left; margin: 0.4rem 1.75rem 1rem 0; }
+@media (min-width: 48rem) { .float-photo.float-left { margin-left: -4rem; margin-right: 1.75rem; } }
+@media (max-width: 30rem) { .float-photo.float-wide, .float-photo.float-left { float: none; width: 100%; margin: 0 0 1.5rem; } }
+.prose::after { content: ""; display: block; clear: both; }
+.gracious { font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: var(--accent); margin: 1.25rem 0 0; }
+.signup-band { background: var(--bg-alt); border-top: 1px solid var(--line); }
