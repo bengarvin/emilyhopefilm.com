@@ -255,10 +255,20 @@ figcaption { font-size: 0.9rem; line-height: 1.5; color: var(--muted); margin-to
 .give-bar-cta { font-weight: 600; margin-left: 0.35rem; }
 
 /* Give page: small photos set into the text, a note of thanks, and a separated signup band */
-.float-photo.float-wide { width: 13rem; }
-@media (min-width: 48rem) { .float-photo.float-wide { width: 15rem; } }
+.float-photo.float-wide { width: 15rem; }
+@media (min-width: 48rem) { .float-photo.float-wide { width: 18.5rem; } }
 .float-photo.float-left { float: left; margin: 0.4rem 1.75rem 1rem 0; }
 @media (min-width: 48rem) { .float-photo.float-left { margin-left: -4rem; margin-right: 1.75rem; } }
 @media (max-width: 30rem) { .float-photo.float-wide, .float-photo.float-left { float: none; width: 100%; margin: 0 0 1.5rem; } }
 .gracious { font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: var(--accent); margin: 1.25rem 0 0; }
 .signup-band { background: var(--bg-alt); border-top: 1px solid var(--line); }
+
+/* Give page: click a small photo to enlarge it */
+.zoom { display: block; cursor: zoom-in; }
+.zoom img { transition: opacity 0.15s; }
+.zoom:hover img, .zoom:focus img { opacity: 0.88; }
+.lightbox { cursor: zoom-out; }
+.lightbox-inner { position: relative; max-width: min(72rem, 100%); text-align: center; }
+.lightbox-inner img { display: block; max-width: 100%; max-height: 82vh; width: auto; height: auto; margin: 0 auto; }
+.lightbox-cap { color: rgba(247, 243, 236, 0.85); font-size: 0.95rem; margin: 0.75rem 0 0; }
+.lightbox-cap a { color: inherit; }
