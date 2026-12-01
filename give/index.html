@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=4">
+  <link rel="stylesheet" href="../css/style.css?v=5">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -66,7 +66,7 @@
       <div class="prose">
         <h2 id="what">What your gift makes possible</h2>
         <figure class="float-photo float-wide">
-          <img src="../img/stills/emily-hope-04-wigs-800.jpg" srcset="../img/stills/emily-hope-04-wigs-800.jpg 800w, ../img/stills/emily-hope-04-wigs-1600.jpg 1600w" sizes="15rem" width="800" height="450" alt="Three wigs on stands on a wooden dresser." loading="lazy" decoding="async">
+          <a class="zoom" href="../img/stills/emily-hope-04-wigs-1600.jpg" data-zoom><img src="../img/stills/emily-hope-04-wigs-800.jpg" srcset="../img/stills/emily-hope-04-wigs-800.jpg 800w, ../img/stills/emily-hope-04-wigs-1600.jpg 1600w" sizes="15rem" width="800" height="450" alt="Three wigs on stands on a wooden dresser." loading="lazy" decoding="async"></a>
           <figcaption>Emily&rsquo;s wigs rest on a dresser.</figcaption>
         </figure>
         <!-- FUNDING NEEDS: add amounts here once the budget is final. -->
@@ -85,7 +85,7 @@
       <div class="prose">
         <h2 id="how">Ways to give</h2>
         <figure class="float-photo float-wide float-left">
-          <img src="../img/events/fundraiser-cathy-wurzer-speaking-800.jpg" srcset="../img/events/fundraiser-cathy-wurzer-speaking-800.jpg 800w, ../img/events/fundraiser-cathy-wurzer-speaking-1600.jpg 1600w" sizes="15rem" width="800" height="450" alt="Cathy Wurzer of End in Mind speaks to guests in the FilmNorth lobby." loading="lazy" decoding="async">
+          <a class="zoom" href="../img/events/fundraiser-cathy-wurzer-speaking-1600.jpg" data-zoom><img src="../img/events/fundraiser-cathy-wurzer-speaking-800.jpg" srcset="../img/events/fundraiser-cathy-wurzer-speaking-800.jpg 800w, ../img/events/fundraiser-cathy-wurzer-speaking-1600.jpg 1600w" sizes="15rem" width="800" height="450" alt="Cathy Wurzer of End in Mind speaks to guests in the FilmNorth lobby." loading="lazy" decoding="async"></a>
           <figcaption>Cathy Wurzer at the film&rsquo;s work-in-progress fundraiser. Photo: <a href="https://www.ctryan.com/">Cory Ryan</a></figcaption>
         </figure>
         <p><strong>Online.</strong> <a href="https://www.tfaforms.com/4873936?ProductionID=701Up000009Q2CHIA0">Give securely online</a> through FilmNorth.</p>
@@ -100,7 +100,7 @@
       <div class="prose">
         <h2 id="thanks">Our thanks</h2>
         <figure class="float-photo float-wide">
-          <img src="../img/stills/emily-hope-10-ruby-at-daycare-800.jpg" srcset="../img/stills/emily-hope-10-ruby-at-daycare-800.jpg 800w, ../img/stills/emily-hope-10-ruby-at-daycare-1600.jpg 1600w" sizes="15rem" width="800" height="450" alt="Ruby plays the flute in a daycare classroom while other children play around her." loading="lazy" decoding="async">
+          <a class="zoom" href="../img/stills/emily-hope-10-ruby-at-daycare-1600.jpg" data-zoom><img src="../img/stills/emily-hope-10-ruby-at-daycare-800.jpg" srcset="../img/stills/emily-hope-10-ruby-at-daycare-800.jpg 800w, ../img/stills/emily-hope-10-ruby-at-daycare-1600.jpg 1600w" sizes="15rem" width="800" height="450" alt="Ruby plays the flute in a daycare classroom while other children play around her." loading="lazy" decoding="async"></a>
           <figcaption>Ruby, back at daycare, plays the flute.</figcaption>
         </figure>
         <p>Supporters can be recognized in the film&rsquo;s credits:</p>
@@ -114,6 +114,31 @@
         <p>Whether you would like to be recognized or prefer to stay anonymous, just let us know. We are grateful for every gift.</p>
       </div>
     </section>
+
+    <div class="modal lightbox" id="photo-modal" hidden>
+      <div class="lightbox-inner" role="dialog" aria-modal="true" aria-label="Enlarged photo">
+        <button type="button" class="modal-close" aria-label="Close photo">&times;</button>
+        <img alt="">
+        <p class="lightbox-cap"></p>
+      </div>
+    </div>
+    <script>
+      // Click a small photo to see it large. Without JavaScript the link simply opens the image.
+      (function () {
+        var m = document.getElementById('photo-modal'), im = m.querySelector('img'), cap = m.querySelector('.lightbox-cap'), last;
+        function close() { m.hidden = true; im.removeAttribute('src'); document.body.style.overflow = ''; if (last) last.focus(); }
+        document.querySelectorAll('[data-zoom]').forEach(function (a) {
+          a.addEventListener('click', function (e) {
+            e.preventDefault(); last = a;
+            var small = a.querySelector('img'), fc = a.closest('figure').querySelector('figcaption');
+            im.src = a.href; im.alt = small.alt; cap.innerHTML = fc ? fc.innerHTML : '';
+            m.hidden = false; document.body.style.overflow = 'hidden'; m.querySelector('.modal-close').focus();
+          });
+        });
+        m.addEventListener('click', function (e) { if (e.target.tagName !== 'A') close(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+      })();
+    </script>
 
     <section class="section center signup-band" aria-labelledby="updates">
       <div class="prose">
