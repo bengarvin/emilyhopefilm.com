@@ -18,7 +18,7 @@ It is a plain static site: HTML files, one CSS file, and images. No frameworks, 
 | The Film (synopsis, opening scene, statement, filmmakers, credits) | `film/index.html` |
 | Screenings | `screenings/index.html` |
 | Press & Festivals (loglines, specs, stills, contacts) | `press/index.html` |
-| Give (donation page, linked from the QR code and the green bar on every page) | `give/index.html` |
+| Give (donation page, linked from the QR code and the Give bar on every page) | `give/index.html` |
 | Support | `support/index.html` |
 | Page-not-found | `404.html` |
 | All colors, fonts and spacing | `css/style.css` (colors are at the top) |
