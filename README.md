@@ -48,6 +48,8 @@ The header and footer are repeated in every page. If you change a link, an email
 
 ## Rules for editors (people and AI)
 
+- **Always start from the current files in this repository.** Never upload a page from a saved or older copy: it silently erases changes made since. AI assistants should read the file from GitHub right before editing it, and only one person or assistant should edit at a time.
+
 - Keep it simple: no animation, carousels, pop-ups or trackers. The film is quiet; the site should be too.
 - Every page keeps exactly one `<h1>`, a unique `<title>` and a unique `<meta name="description">`.
 - Every image needs meaningful `alt` text.
