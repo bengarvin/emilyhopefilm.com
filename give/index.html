@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=6">
+  <link rel="stylesheet" href="../css/style.css?v=7">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -49,11 +49,15 @@
       <div class="prose">
         <p class="eyebrow">Give</p>
         <h1 id="t">Help bring the <em>Emily Hope</em> documentary to the world</h1>
-        <p class="lede">Emily invited us to film the final months of her life, hoping her story would spark honest conversations about how we live, how we die and how we care for one another. We then followed her husband, Rob, and daughter, Ruby, for seven more years. Now we are raising the final funds to finish the film and bring it to communities across Minnesota and beyond.</p>
-        <!-- GOAL AND PROGRESS: when the numbers are set, add a line here, e.g.
-        <p class="goal"><strong>$X raised</strong> of our $Y goal</p> -->
+        <!-- GOAL AND PROGRESS: generated from RAISED and GOAL in build.py -->
+        <div class="progress" role="group" aria-label="Fundraising progress">
+          <p class="progress-big"><strong>$101K</strong> to go</p>
+          <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="150" aria-valuenow="49" aria-label="$49K raised of $150K"><span style="width:33%"></span></div>
+          <p class="progress-labels"><span>$49K raised</span><span>$150K goal</span></p>
+        </div>
         <p class="gracious">Every gift, at any size, is meaningful to us and helps carry Emily&rsquo;s story forward. Thank you.</p>
         <div class="btn-row"><a class="btn" href="https://www.tfaforms.com/4873936?ProductionID=701Up000009Q2CHIA0">Give online</a></div>
+        <p class="lede give-story">Emily invited us to film the final months of her life, hoping her story would spark honest conversations about how we live, how we die and how we care for one another. We then followed her husband, Rob, and daughter, Ruby, for seven more years. Now we are raising the final funds to finish the film and bring it to communities across Minnesota and beyond.</p>
         <p class="note">Gifts are made through our fiscal sponsor, <a href="https://filmnorth.org/fiscally-sponsored-projects/emily-hope/">FilmNorth</a>, a Minnesota nonprofit, and are tax-deductible to the extent allowed by law.</p>
       </div>
     </section>
@@ -66,19 +70,22 @@
     <section class="section" aria-labelledby="what">
       <div class="prose">
         <h2 id="what">What your gift makes possible</h2>
+        <!-- FUNDING NEEDS: amounts come from COSTS in build.py -->
+        <ul class="costs">
+          <li><span class="cost-name">Filmmaking team<span class="cost-note">Producing, directing, writing and shooting</span></span><span class="cost-amt">$50K</span></li>
+          <li><span class="cost-name">Impact campaign<span class="cost-note">Community screenings and conversations with Cathy Wurzer and <a href="https://www.endinmindproject.org/">End in Mind</a></span></span><span class="cost-amt">$25K</span></li>
+          <li><span class="cost-name">Final edit and deliverables<span class="cost-note">Finishing the edit and the files theaters and festivals need</span></span><span class="cost-amt">$20K</span></li>
+          <li><span class="cost-name">Sound mix and color grading<span class="cost-note">So the film looks and sounds the way it should</span></span><span class="cost-amt">$20K</span></li>
+          <li><span class="cost-name">Animation<span class="cost-note">Hand-drawn sequences</span></span><span class="cost-amt">$15K</span></li>
+          <li><span class="cost-name">Music score<span class="cost-note">An original score</span></span><span class="cost-amt">$12K</span></li>
+          <li><span class="cost-name">Festival submissions and travel<span class="cost-note">Getting the film in front of audiences</span></span><span class="cost-amt">$8K</span></li>
+        </ul>
         <figure class="float-photo float-wide">
           <a class="zoom" href="../img/stills/emily-hope-04-wigs-1600.jpg" data-zoom><img src="../img/stills/emily-hope-04-wigs-800.jpg" srcset="../img/stills/emily-hope-04-wigs-800.jpg 800w, ../img/stills/emily-hope-04-wigs-1600.jpg 1600w" sizes="15rem" width="800" height="450" alt="Three wigs on stands on a wooden dresser." loading="lazy" decoding="async"></a>
           <figcaption>Emily&rsquo;s wigs rest on a dresser.</figcaption>
         </figure>
-        <!-- FUNDING NEEDS: add amounts here once the budget is final. -->
-        <ul>
-          <li>Final edit and delivery, and support for the filmmaking team</li>
-          <li>Hand-drawn animation</li>
-          <li>An original score</li>
-          <li>Sound mix and color</li>
-          <li>Captions and subtitles, so more people can see the film</li>
-          <li>Community screenings and conversations with Cathy Wurzer and <a href="https://www.endinmindproject.org/">End in Mind</a></li>
-        </ul>
+        <p class="costs-total">Total to finish and share the film: <strong>$150K</strong></p>
+        <p class="thanks-funders">Thank you to the Morgan Family Foundation, the Minnesota State Arts Board, and everyone who gave at our first fundraiser with Cathy Wurzer and <a href="https://www.endinmindproject.org/">End in Mind</a>.</p>
       </div>
     </section>
 
