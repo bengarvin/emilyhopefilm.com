@@ -289,3 +289,19 @@ figcaption { font-size: 0.9rem; line-height: 1.5; color: var(--muted); margin-to
 .give-hero .lede { font-family: var(--sans); font-size: 1.2rem; line-height: 1.6; }
 .give-hero .gracious { font-family: var(--sans); font-style: normal; font-size: 1.1rem; font-weight: 600; }
 @media (max-width: 47.99rem) { .give-hero .lede { font-size: 1.08rem; } .give-hero .gracious { font-size: 1.02rem; } }
+
+/* Give page: fundraising progress (navy band) and cost list */
+.progress { margin: 1.75rem 0 0.5rem; max-width: 30rem; }
+.progress-big { font-family: var(--serif); font-size: 1.5rem; margin: 0 0 0.6rem; color: var(--accent-ink); }
+.progress-big strong { font-size: 3.2rem; font-weight: 500; color: var(--warm-soft); margin-right: 0.35rem; line-height: 1; }
+.progress-bar { height: 0.6rem; border-radius: 1rem; background: rgba(247, 243, 236, 0.22); overflow: hidden; }
+.progress-bar span { display: block; height: 100%; background: var(--warm-soft); border-radius: 1rem; }
+.progress-labels { display: flex; justify-content: space-between; font-size: 0.9rem; color: rgba(247, 243, 236, 0.85); margin: 0.45rem 0 0; }
+.costs { list-style: none; padding: 0; margin: 1rem 0 0; }
+.costs li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+.cost-name { font-weight: 600; }
+.cost-note { display: block; font-weight: 400; font-size: 0.9rem; color: var(--muted); }
+.cost-amt { font-family: var(--serif); font-size: 1.5rem; color: var(--warm); white-space: nowrap; }
+.costs-total { margin-top: 1rem; }
+.thanks-funders { font-size: 0.95rem; color: var(--muted); }
+.give-hero .give-story { margin-top: 1.75rem; }
