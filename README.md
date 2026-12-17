@@ -42,7 +42,7 @@ The header and footer are repeated in every page. If you change a link, an email
 
 **Add or replace a photo.** Save three copies, 800, 1600 and 2400 pixels wide, in `img/stills/` using the naming pattern already there, and update the `<img>` tag. Add the original to `press/stills/` if it should be downloadable. Never alter photographs beyond resizing and cropping.
 
-**Update the fundraising goal or budget.** In `give/index.html`, find the `GOAL AND PROGRESS` and `FUNDING NEEDS` comments. Online gifts go to FilmNorth's form for this project; checks and donor-advised fund gifts go to FilmNorth (EIN 41-1594894) with the working title "Will She Remember Me?" noted.
+**Update the budget lines.** In `give/index.html`, find the `FUNDING NEEDS` comment. The page shows budget lines only, with no goal, raised or to-go figures, and the amounts match the Emily Hope one-sheet PDF. Online gifts go to FilmNorth's form for this project; checks and donor-advised fund gifts go to FilmNorth (EIN 41-1594894) with the working title "Will She Remember Me?" noted.
 
 **Email signup.** The "Stay in touch" form on the Home, Screenings and Support pages sends addresses to Kit (kit.com), form "Emily Hope updates" (ID 10171319). Kit emails a confirmation link, then sends people to `thanks/` and `thanks/confirmed/`. Subscribers and broadcasts are managed in Kit, not here.
 
